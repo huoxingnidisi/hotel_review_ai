@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+data/raw/*.csv
+data/processed/*.csv
+*.log
+.DS_Store
+Thumbs.db
+artifacts/*.joblib

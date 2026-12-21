@@ -1,0 +1,10 @@
+{
+  "environment": {"python":"3.13.5","scikit_learn":"1.8.0","pandas":"2.2.3","joblib":"1.5.3"},
+  "data":{"train_samples":6212,"validation_samples":776,"test_samples":777,"test_label_counts":{"0":245,"1":532}},
+  "tfidf":{"analyzer":"char","ngram_range":[1,2],"max_features":30000,"vocabulary_size":30000},
+  "models":{
+    "LogisticRegression":{"test":{"accuracy":0.9060489060489061,"precision_macro":0.8848390176169401,"recall_macro":0.9082706766917292,"f1_macro":0.8946084397232963,"confusion_matrix":[[224,21],[52,480]]}},
+    "MultinomialNB":{"test":{"accuracy":0.7824967824967825,"precision_macro":0.8476217179047367,"recall_macro":0.6617078410311493,"f1_macro":0.677040677040677,"confusion_matrix":[[82,163],[6,526]]}},
+    "LinearSVC":{"test":{"accuracy":0.9163449163449163,"precision_macro":0.90039671188329,"recall_macro":0.9080827067669173,"f1_macro":0.9040640522751664,"confusion_matrix":[[217,28],[37,495]]}}
+  }
+}

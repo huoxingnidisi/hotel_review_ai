@@ -1,0 +1,6 @@
+{
+  "validation_accuracy": 0.8621134020618557,
+  "validation_macro_f1": 0.8445253765997884,
+  "train_samples": 6212,
+  "validation_samples": 776
+}
